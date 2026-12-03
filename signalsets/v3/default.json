@@ -333,7 +333,8 @@
   ]},
 { "hdr": "764", "rax": "76C", "dbg": true, "cmd": {"22": "A224"}, "freq": 0.5,
   "signals": [
-    {"id": "FORD_CC_TGT_VSS", "path": "Cruise control", "fmt": { "len": 16, "max": 736, "min": -736, "mul": 3.6, "div": 10, "sign": true, "unit": "kilometersPerHour" }, "name": "Target speed", "description": "The speed of the vehicle ahead of you."}
+    {"id": "FORD_CC_TGT_VSS",     "path": "Cruise control", "fmt": { "len": 16, "max": 736,   "min": -736, "mul": 3.6, "div": 10, "sign": true, "unit": "kilometersPerHour" }, "name": "Target speed",             "description": "The speed of the vehicle ahead of you."},
+    {"id": "FORD_CC_TGT_VSS_RAW", "path": "Cruise control", "fmt": { "len": 16, "max": 65535,                                                   "unit": "scalar"            }, "name": "Cruise target speed, raw", "description": "The speed of the vehicle ahead of you."}
   ]},
 { "hdr": "764", "rax": "76C", "dbg": true, "cmd": {"22": "DD01"}, "freq": 30,
   "signals": [
